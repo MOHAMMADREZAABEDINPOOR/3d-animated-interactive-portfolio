@@ -1,60 +1,39 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="SPATIAL PORTFOLIO: an expressive three-dimensional sculptural portfolio" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🪐 SPATIAL PORTFOLIO
+<!-- PIMX README · 3d-animated-interactive-portfolio · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="SPATIAL PORTFOLIO: پورتفولیویی که داخلش حرکت می‌کنی، نه این‌که فقط ازش رد بشی."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-نمونه‌کار شخصی با فرانت‌اند React Three Fiber و API پروژه در Express؛ صحنه‌های Three.js و حرکت Framer Motion به نمایش پروژه‌ها شکل می‌دهند.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="نقشه‌ی طبقه‌ها"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="یک پورتفولیو در دو نیمه"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🪐 تجربه | برنامه وب / تجربه مرورگری |
-| 🧰 فناوری | `Node.js` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-showcase.fa.svg" width="100%" alt="صحنه‌ها و صفحه"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-spotlight.fa.svg" width="100%" alt="محتوا در یک آبجکت"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-flow.fa.svg" width="100%" alt="یک درخواست، از اول تا آخر"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-numbers.fa.svg" width="100%" alt="شمرده‌شده در مخزن"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-stack.fa.svg" width="100%" alt="از چی ساخته شده"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| 🎨 تصویر | صحنه سه‌بعدی اصلی و صحنه‌های مکمل |
-| ⚡ روند کار | بخش معرفی، مهارت‌ها، ارزش‌ها و پروژه‌ها |
-| ⚡ روند کار | استفاده از React Three Fiber، Drei و Framer Motion |
-| 🔌 اتصال | کلاینت Vite و سرور Express مستقل |
+<p align="center"><img src="assets/pimx-readme/08-commands.fa.svg" width="100%" alt="اسکریپت‌های مهم"/></p>
 
-<a id="پشته-فنی"></a>
+<a id="quick-start"></a>
 
-## 🧰 پشته فنی
-
-| ابزار | نسخه یا منبع |
-|---|---|
-| Node.js | `package.json` |
-
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/09-quick.fa.svg" width="100%" alt="شروع سریع"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio.git
 cd 3d-animated-interactive-portfolio
-
 npm ci
 npm --prefix client install
 npm --prefix server install
@@ -63,97 +42,28 @@ npm run dev
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/10-config.fa.svg" width="100%" alt="فقط یک تنظیم"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/11-tree.fa.svg" width="100%" alt="اتاق‌های این ساختمون"/></p>
 
-کلیدهای زیر از فایل نمونه یا کد استخراج شده‌اند؛ همه الزاماً اجباری نیستند. مقدار و پیش‌فرض را در همان فایل بررسی و اسرار را فقط در محیط محلی یا هاست تنظیم کنید.
+<p align="center"><img src="assets/pimx-readme/12-limits.fa.svg" width="100%" alt="چیزهایی که اول باید بدونی"/></p>
 
-| نام | کاربرد |
-|---|---|
-| `PORT` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
+<p align="center"><img src="assets/pimx-readme/13-timeline.fa.svg" width="100%" alt="اول منتشر شد، بعد صیقل خورد"/></p>
 
-<a id="استفاده"></a>
+<p align="center"><img src="assets/pimx-readme/14-related.fa.svg" width="100%" alt="پورتفولیوهای دیگه‌ی PIMX"/></p>
 
-## 🎯 استفاده
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/pimxportfolio"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX PORTFOLIO"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/personal-website"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PERSONAL WEBSITE"/></a>
+</p>
 
-وابستگی ریشه، client و server را نصب و dev را از ریشه اجرا کنید. پیش از معرفی سایت، داده پروژه و متن نمونه‌کار را به‌روز کنید.
+<p align="center"><img src="assets/pimx-readme/15-credits.fa.svg" width="100%" alt="اعتبار و مجوز"/></p>
 
-<a id="ساختار-پروژه"></a>
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`client/`](client/) | برنامه مرورگر |
-| [`server/`](server/) | پیاده‌سازی سرور |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 سرور توسعه |
-| `npm run build` | 📦 ساخت نسخه انتشار |
-| `npm run start` | ▶️ سرور برنامه |
-
-<div dir="ltr">
-
-```bash
-npm run dev
-npm run build
-npm run start
-```
-
-</div>
-
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-خروجی build را مطابق معماری منتشر کنید: پروژه دارای server به فرایند Node نیاز دارد؛ رابط Vite استاتیک می‌تواند از dist میزبانی شود. توابع Pages، KV یا D1 به تنظیم مستقل نیاز دارند.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-رندر WebGL به مرورگر و GPU وابسته است. برای موبایل ممکن است صحنه ساده‌تر لازم باشد. سرور API باید جدا از فرانت‌اند استاتیک میزبانی شود.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🪐 **SPATIAL PORTFOLIO** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
